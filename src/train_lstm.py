@@ -1,0 +1,1 @@
+def demo(): return 'train_lstm placeholder'
